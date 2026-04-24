@@ -1,0 +1,19 @@
+{
+  "root": true,
+  "ignorePatterns": ["build", "node_modules", ".next"],
+  "env": { "browser": true, "es2022": true, "node": true },
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": { "ecmaVersion": "latest", "sourceType": "module" },
+  "extends": ["eslint:recommended", "plugin:react/recommended", "plugin:react-hooks/recommended", "eslint-config-prettier"],
+  "settings": { "react": { "version": "detect" } },
+  "rules": {
+    "react/react-in-jsx-scope": "off"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.test.ts"],
+      "env": { "node": true },
+      "rules": { "react-hooks/rules-of-hooks": "off", "react/display-name": "off" }
+    }
+  ]
+}
